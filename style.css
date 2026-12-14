@@ -256,11 +256,6 @@ body {
     }
 }
 
-.about-section {
-    outline: 3px solid red;
-    min-height: 500px;
-}
-
 .contact-section {
     background-color: #151515;
     color: #FAF9F6;
@@ -319,4 +314,71 @@ body {
     font-size: 9px;
     letter-spacing: 1.5px;
     color: #B7B2AC;
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 550px;
+        height: 75vh;
+    }
+
+    .hero-subtitle {
+        font-size: 9px;
+        letter-spacing: 2px;
+        line-height: 1.8;
+    }
+
+    .portfolio-section,
+    .events-section {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .section-heading h2 {
+        font-size: 52px;
+    }
+
+    .about-section {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .about-image img {
+        max-height: 500px;
+    }
+
+    .about-content {
+        padding: 45px 15px 0;
+    }
+
+    .contact-section {
+        padding-top: 75px;
+    }
+
+    .contact-location {
+        margin-top: 55px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .section-heading h2 {
+        font-size: 46px;
+    }
+
+    .contact-section h2 {
+        font-size: 54px;
+    }
+
+    .contact-footer {
+        flex-direction: column;
+        gap: 12px;
+    }
+
 }

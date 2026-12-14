@@ -1,0 +1,94 @@
+
+---
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    center: true
+    controls: true
+    title-slide: false
+    css: presentation.css
+---
+
+## Photography & visual stories
+
+A personal portfolio focused on portraits and events.
+
+Milan, Italy
+
+---
+
+## The project
+
+A photography portfolio developed for the Web Communication course at the University of Milan.
+
+The website brings together portrait photography, event coverage and visual storytelling.
+
+---
+
+## Visual identity
+
+::: {.columns}
+::: {.column width="48%"}
+![](../images/portraits/portrait-pictures%20(1).jpeg){.slide-photo}
+:::
+
+::: {.column width="52%"}
+An editorial and minimalist visual direction.
+
+- Off-white and black as the main colors
+- Deep red as an accent
+- Cormorant Garamond for headings
+- Montserrat for body text
+- Large photographs and clean layouts
+:::
+:::
+
+---
+
+## Website structure
+
+::: {.columns}
+::: {.column width="50%"}
+**Home** - introduction to the portfolio.
+
+**Portraits** - a selection of portrait photography.
+
+**Events** - photographs from events and experiences.
+
+**About** - background and introduction.
+
+**Contact** - direct contact through WhatsApp.
+:::
+
+::: {.column width="50%"}
+![](../images/events/event-pictures%20(1).jpeg){.slide-photo}
+:::
+:::
+
+---
+
+## Technologies
+
+**HTML5** - structure and content.
+
+**CSS3** - design and responsive layout.
+
+**JavaScript** - navigation through the image galleries.
+
+**Bootstrap 5.3.3** - responsive grid and mobile navigation.
+
+**GitHub Pages** - website publication.
+
+---
+
+## Amanda Passos
+
+Photography & visual stories
+
+A portfolio focused on portraits and events.
+
+Milan, Italy
+
+[Explore the website](https://amandabeatriz-passos.github.io/amanda-passos-photography/)

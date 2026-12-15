@@ -16,13 +16,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
 
     <header>
         <nav class="navbar navbar-expand-lg">
             <div class="container-fluid px-4 px-lg-5">
 
-                <a class="navbar-brand" href="#">AMANDA PASSOS</a>
+                <a class="navbar-brand" href="#top">AMANDA PASSOS</a>
 
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -31,7 +31,10 @@
                 <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
                     <ul class="navbar-nav">
                         <li class="nav-item">
-                            <a class="nav-link" href="#work">WORK</a>
+                            <a class="nav-link" href="#work">PORTRAITS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#events">EVENTS</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#about">ABOUT</a>
@@ -53,7 +56,7 @@
             <div class="hero-content">
                 <p class="hero-subtitle">PHOTOGRAPHY BY AMANDA PASSOS — MILAN, ITALY</p>
 
-                <h1>Stories, people<span>.</span></h1>
+                <h1>Portraits & moments that matter<span>.</span></h1>
 
                 <a href="#work" class="hero-button">EXPLORE THE PORTFOLIO</a>
             </div>
@@ -72,24 +75,24 @@
 
                 <div class="gallery">
 
-                    <div class="gallery-viewport">
+                    <div class="gallery-viewport" id="portrait-viewport">
                         <div class="gallery-track" id="portrait-track">
 
-                            <img src="images/portraits/portrait-pictures%20%281%29.jpeg" alt="Portrait photography 1">
-                            <img src="images/portraits/portrait-pictures%20%282%29.jpeg" alt="Portrait photography 2">
-                            <img src="images/portraits/portrait-pictures%20%283%29.jpeg" alt="Portrait photography 3">
-                            <img src="images/portraits/portrait-pictures%20%284%29.jpeg" alt="Portrait photography 4">
-                            <img src="images/portraits/portrait-pictures%20%285%29.jpeg" alt="Portrait photography 5">
-                            <img src="images/portraits/portrait-pictures%20%286%29.jpeg" alt="Portrait photography 6">
-                            <img src="images/portraits/portrait-pictures%20%287%29.jpeg" alt="Portrait photography 7">
-                            <img src="images/portraits/portrait-pictures%20%288%29.jpeg" alt="Portrait photography 8">
+                            <img src="images/portraits/portrait-pictures (1).jpeg" alt="Portrait photograph 1">
+                            <img src="images/portraits/portrait-pictures (2).jpeg" alt="Portrait photograph 2">
+                            <img src="images/portraits/portrait-pictures (3).jpeg" alt="Portrait photograph 3">
+                            <img src="images/portraits/portrait-pictures (4).jpeg" alt="Portrait photograph 4">
+                            <img src="images/portraits/portrait-pictures (5).jpeg" alt="Portrait photograph 5">
+                            <img src="images/portraits/portrait-pictures (6).jpeg" alt="Portrait photograph 6">
+                            <img src="images/portraits/portrait-pictures (7).jpeg" alt="Portrait photograph 7">
+                            <img src="images/portraits/portrait-pictures (8).jpeg" alt="Portrait photograph 8">
 
                         </div>
                     </div>
 
                     <div class="gallery-controls">
-                        <button class="gallery-arrow" id="portrait-prev">←</button>
-                        <button class="gallery-arrow" id="portrait-next">→</button>
+                        <button class="gallery-arrow" id="portrait-prev" aria-label="Previous portrait">←</button>
+                        <button class="gallery-arrow" id="portrait-next" aria-label="Next portrait">→</button>
                     </div>
 
                 </div>
@@ -113,21 +116,21 @@
                     <div class="gallery-viewport" id="events-viewport">
                         <div class="gallery-track" id="events-track">
 
-                            <img src="images/events/event-pictures%20%281%29.jpeg" alt="Event photography 1">
-                            <img src="images/events/event-pictures%20%282%29.jpeg" alt="Event photography 2">
-                            <img src="images/events/event-pictures%20%283%29.jpeg" alt="Event photography 3">
-                            <img src="images/events/event-pictures%20%284%29.jpg" alt="Event photography 4">
-                            <img src="images/events/event-pictures%20%285%29.jpg" alt="Event photography 5">
-                            <img src="images/events/event-pictures%20%286%29.jpeg" alt="Event photography 6">
-                            <img src="images/events/event-pictures%20%287%29.jpeg" alt="Event photography 7">
-                            <img src="images/events/event-pictures%20%288%29.jpeg" alt="Event photography 8">
+                            <img src="images/events/event-pictures (1).jpeg" alt="Event photograph 1">
+                            <img src="images/events/event-pictures (2).jpeg" alt="Event photograph 2">
+                            <img src="images/events/event-pictures (3).jpeg" alt="Event photograph 3">
+                            <img src="images/events/event-pictures (4).jpg" alt="Event photograph 4">
+                            <img src="images/events/event-pictures (5).jpg" alt="Event photograph 5">
+                            <img src="images/events/event-pictures (6).jpeg" alt="Event photograph 6">
+                            <img src="images/events/event-pictures (7).jpeg" alt="Event photograph 7">
+                            <img src="images/events/event-pictures (8).jpeg" alt="Event photograph 8">
 
                         </div>
                     </div>
 
                     <div class="gallery-controls">
-                        <button class="gallery-arrow" id="events-prev">←</button>
-                        <button class="gallery-arrow" id="events-next">→</button>
+                        <button class="gallery-arrow" id="events-prev" aria-label="Previous event photo">←</button>
+                        <button class="gallery-arrow" id="events-next" aria-label="Next event photo">→</button>
                     </div>
 
                 </div>
@@ -182,17 +185,31 @@
                     Available for portraits, events & celebrations in Milan.
                 </p>
 
-                <a href="https://wa.me/5541999861228" target="_blank" rel="noopener noreferrer" class="contact-button">
-                    GET IN TOUCH
-                </a>
+                <form id="contact-form" class="contact-form">
+                    <label for="name">NAME</label>
+                    <input type="text" id="name" required>
+
+                    <label for="type">TYPE OF SHOOT</label>
+                    <select id="type">
+                        <option>Portrait</option>
+                        <option>Event</option>
+                        <option>Other</option>
+                    </select>
+
+                    <label for="message">MESSAGE</label>
+                    <textarea id="message" rows="4" required></textarea>
+
+                    <button type="submit" class="contact-button">SEND ON WHATSAPP</button>
+                </form>
 
                 <p class="contact-location">MILAN, ITALY</p>
 
-                <div class="contact-footer">
+                <footer class="contact-footer">
                     <span>AMANDA PASSOS</span>
                     <span>PHOTOGRAPHY & VISUAL STORIES</span>
+                    <a href="#top">BACK TO TOP</a>
                     <span>© 2026</span>
-                </div>
+                </footer>
 
             </div>
 

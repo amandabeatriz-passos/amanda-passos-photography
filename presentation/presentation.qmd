@@ -1,4 +1,3 @@
-
 ---
 format:
   revealjs:
@@ -11,7 +10,7 @@ format:
     css: presentation.css
 ---
 
-## Photography & visual stories
+## Portraits & moments that matter[.]{.dot}
 
 A personal portfolio focused on portraits and events.
 
@@ -59,7 +58,7 @@ An editorial and minimalist visual direction.
 
 **About** - background and introduction.
 
-**Contact** - direct contact through WhatsApp.
+**Contact** - a form that opens WhatsApp with a ready message.
 :::
 
 ::: {.column width="50%"}
@@ -75,7 +74,7 @@ An editorial and minimalist visual direction.
 
 **CSS3** - design and responsive layout.
 
-**JavaScript** - navigation through the image galleries.
+**JavaScript** - looping image galleries and the contact form.
 
 **Bootstrap 5.3.3** - responsive grid and mobile navigation.
 
@@ -83,9 +82,9 @@ An editorial and minimalist visual direction.
 
 ---
 
-## Amanda Passos
+## Portraits & moments that matter[.]{.dot}
 
-Photography & visual stories
+Amanda Passos - photography & visual stories
 
 A portfolio focused on portraits and events.
 

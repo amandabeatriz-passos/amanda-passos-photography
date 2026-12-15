@@ -1,51 +1,50 @@
+function setupCarousel(trackId, viewportId, prevId, nextId) {
+    const track = document.getElementById(trackId);
+    const viewport = document.getElementById(viewportId);
+    const prevButton = document.getElementById(prevId);
+    const nextButton = document.getElementById(nextId);
 
-const portraitTrack = document.getElementById("portrait-track");
-const portraitViewport = document.querySelector(".gallery-viewport");
+    function getStep() {
+        const firstImage = track.querySelector("img");
+        return firstImage.getBoundingClientRect().width + 18;
+    }
 
-const portraitNext = document.getElementById("portrait-next");
-const portraitPrev = document.getElementById("portrait-prev");
+    nextButton.addEventListener("click", function () {
+        const reachedEnd = viewport.scrollLeft + viewport.clientWidth >= viewport.scrollWidth - 5;
 
-function getPortraitStep() {
-    const firstImage = portraitTrack.querySelector("img");
-    return firstImage.getBoundingClientRect().width + 18;
+        if (reachedEnd) {
+            viewport.scrollTo({ left: 0, behavior: "smooth" });
+        } else {
+            viewport.scrollBy({ left: getStep(), behavior: "smooth" });
+        }
+    });
+
+    prevButton.addEventListener("click", function () {
+        const atStart = viewport.scrollLeft <= 5;
+
+        if (atStart) {
+            viewport.scrollTo({ left: viewport.scrollWidth, behavior: "smooth" });
+        } else {
+            viewport.scrollBy({ left: -getStep(), behavior: "smooth" });
+        }
+    });
 }
 
-portraitNext.addEventListener("click", function () {
-    portraitViewport.scrollBy({
-        left: getPortraitStep(),
-        behavior: "smooth"
-    });
-});
-
-portraitPrev.addEventListener("click", function () {
-    portraitViewport.scrollBy({
-        left: -getPortraitStep(),
-        behavior: "smooth"
-    });
-});
+setupCarousel("portrait-track", "portrait-viewport", "portrait-prev", "portrait-next");
+setupCarousel("events-track", "events-viewport", "events-prev", "events-next");
 
 
-const eventsTrack = document.getElementById("events-track");
-const eventsViewport = document.getElementById("events-viewport");
+const contactForm = document.getElementById("contact-form");
 
-const eventsNext = document.getElementById("events-next");
-const eventsPrev = document.getElementById("events-prev");
+contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
 
-function getEventsStep() {
-    const firstImage = eventsTrack.querySelector("img");
-    return firstImage.getBoundingClientRect().width + 18;
-}
+    const name = document.getElementById("name").value;
+    const type = document.getElementById("type").value;
+    const message = document.getElementById("message").value;
 
-eventsNext.addEventListener("click", function () {
-    eventsViewport.scrollBy({
-        left: getEventsStep(),
-        behavior: "smooth"
-    });
-});
+    const text = "Hi Amanda, I'm " + name + ". Shoot type: " + type + ". " + message;
+    const url = "https://wa.me/5541999861228?text=" + encodeURIComponent(text);
 
-eventsPrev.addEventListener("click", function () {
-    eventsViewport.scrollBy({
-        left: -getEventsStep(),
-        behavior: "smooth"
-    });
+    window.open(url, "_blank");
 });
